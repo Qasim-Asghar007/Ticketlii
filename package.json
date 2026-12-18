@@ -1,0 +1,38 @@
+{
+  "name": "ticketlii",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/index.js --dev",
+    "build": "vite build",
+    "test": "node --test",
+    "test:browser": "npm run build && node --test qa/browser-checks.mjs",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "hotspot": "npm run build && node server/index.js --hotspot",
+    "admin": "node --env-file-if-exists=.env server/promote-admin.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "file-type": "^22.4.0",
+    "google-auth-library": "^11.4.1",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.94.0",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.66.1",
+    "vite": "^8.4.4"
+  }
+}
